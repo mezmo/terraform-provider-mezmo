@@ -202,7 +202,7 @@ func TestAccHttpDestination(t *testing.T) {
 						tls_protocols = ["h2"]
 						proxy = {
 							enabled = true
-							endpoint = "http://myproxy.com"
+							endpoint = "http://google.com:3128"
 							hosts_bypass_proxy = ["0.0.0.0", "1.1.1.1"]
 						}
 						rate_limiting = {
@@ -235,7 +235,7 @@ func TestAccHttpDestination(t *testing.T) {
 						"tls_protocols.#":             "1",
 						"tls_protocols.0":             "h2",
 						"proxy.enabled":               "true",
-						"proxy.endpoint":              "http://myproxy.com",
+						"proxy.endpoint":              "http://google.com:3128",
 						"proxy.hosts_bypass_proxy.#":  "2",
 						"proxy.hosts_bypass_proxy.0":  "0.0.0.0",
 						"proxy.hosts_bypass_proxy.1":  "1.1.1.1",
