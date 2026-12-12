@@ -17,6 +17,9 @@ import (
 const DATA_PROFILER_PROCESSOR_TYPE_NAME = "data_profiler"
 const DATA_PROFILER_PROCESSOR_NODE_NAME = "data-profiler"
 
+const dataProfilerDeprecationMessage = "The mezmo_data_profiler_processor resource is deprecated and will be " +
+	"removed in a future release."
+
 type DataProfilerProcessorModel struct {
 	Id           StringValue `tfsdk:"id"`
 	PipelineId   StringValue `tfsdk:"pipeline_id"`
@@ -32,7 +35,9 @@ type DataProfilerProcessorModel struct {
 }
 
 var DataProfilerProcessorResourceSchema = schema.Schema{
-	Description: "Profile the data sent through your pipeline, generating annotations and saving profile data.",
+	Description: "Profile the data sent through your pipeline, generating annotations and saving profile data. " +
+		"**Deprecated:** " + dataProfilerDeprecationMessage,
+	DeprecationMessage: dataProfilerDeprecationMessage,
 	Attributes: ExtendBaseAttributes(map[string]schema.Attribute{
 		"app_fields":   ListAttributeSchemaGenerator("app"),
 		"host_fields":  ListAttributeSchemaGenerator("host"),
