@@ -3,12 +3,12 @@
 page_title: "mezmo_data_profiler_processor Resource - terraform-provider-mezmo"
 subcategory: ""
 description: |-
-  Profile the data sent through your pipeline, generating annotations and saving profile data.
+  Profile the data sent through your pipeline, generating annotations and saving profile data. Deprecated: The mezmo_data_profiler_processor resource is deprecated and will be removed in a future release.
 ---
 
 # mezmo_data_profiler_processor (Resource)
 
-Profile the data sent through your pipeline, generating annotations and saving profile data.
+Profile the data sent through your pipeline, generating annotations and saving profile data. **Deprecated:** The mezmo_data_profiler_processor resource is deprecated and will be removed in a future release.
 
 ## Example Usage
 
